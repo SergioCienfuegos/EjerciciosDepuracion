@@ -8,7 +8,7 @@ public class Ejemplo2While {
 
     public static int pedirNumero(){
         Scanner sc = new Scanner (System.in);
-        System.ou.print("Introduce un numero: ");
+        System.ou.print("Introduce un numero, por favor");
         return sc.nextInt();
     
     }
