@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class Ejemplo1While {
     public static void main(String[] args) {
-        int suma = 0, num;
+        int suma = 0, numero;
         Scanner sc = new Scanner(System.in);
         System.out.print("Introduzca un número, por favor ");
         num = sc.nextInt();
@@ -20,7 +20,7 @@ public Ejemplo1While() {
 
 this.suma = 0;
 
-this.contador = 0;
+this.numero = 0;
 
     }
 }
